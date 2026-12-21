@@ -41,9 +41,9 @@
     "semver": "^7",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.76.0"
   },
   "resolutions": {
-    "@typescript-eslint/utils": "8.75.0"
+    "@typescript-eslint/utils": "8.76.0"
   }
 }
